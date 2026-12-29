@@ -1,8 +1,8 @@
 {
   "Artists, Painters, Writers, and...": [
+    "Edith Corrine",
     "",
-    "",
-    "",
+    "W.G. Hoyt",
     "Miss Maud Delancy",
     "Preston Stephenson",
     "Evelyn Miller",
@@ -14,9 +14,9 @@
     "Richard McCullogh"
   ],
   "Fauna of North America": [
+    "Black Widow Spider",
     "",
-    "",
-    "",
+    "Bluejay",
     "Catfish",
     "Coral Snake",
     "Grouper",
@@ -28,9 +28,9 @@
     "Turkey"
   ],
   "Prominent Americans": [
+    "President Fisher",
     "",
-    "",
-    "",
+    "Lillian Powell",
     "Leviticus Cornwall",
     "JD McKnight",
     "Luther Covington",
@@ -42,10 +42,10 @@
     "President Alfred Macalister"
   ],
   "Stars of the Stage": [
+    "Laurence Dunn",
     "",
-    "",
-    "",
-    "",
+    "Jesse Raymond",
+    "Augusta Tremlow",
     "Mabel Potter",
     "Robin Koninsky",
     "Isadore Reid",
@@ -56,10 +56,10 @@
     "Robert Elliott Patchen"
   ],
   "Gems of Beauty": [
-    "",
+    "Leila Stetson",
     "",
     "Hattie Langtry",
-    "",
+    "Isabelle Standish",
     "Maud Engel",
     "Sadie Russell",
     "Geraldine Emerson",
@@ -70,7 +70,7 @@
     "Pauline Henderson"
   ],
   "Famous Gunslingers": [
-    "",
+    "Frank Heck",
     "",
     "Jack Hall Gang",
     "Butcher Brothers",
@@ -86,7 +86,7 @@
   "Amazing Inventions": [
     "",
     "",
-    "",
+    "Electrical Execution Apparatus",
     "WM A Burt's Typewriter",
     "Buck's Revolver",
     "Telegraph",
@@ -100,8 +100,8 @@
   "Vista and Sceneries": [
     "",
     "",
-    "",
-    "",
+    "Blackwater",
+    "Armadillo",
     "Rio Bravo",
     "The Grizzlies",
     "",
@@ -114,7 +114,7 @@
   "Wild Flora of North America": [
     "",
     "",
-    "",
+    "Oleander Sage",
     "Yarrow",
     "Indian Tobacco",
     "Black Mangrove",
@@ -143,7 +143,7 @@
     "",
     "",
     "Camel Caravan",
-    "",
+    "Elephant Carriage",
     "Goat Carriage",
     "Hot Air Balloon",
     "U.S. Frigate",
@@ -154,9 +154,9 @@
     "Velocipede"
   ],
   "Breeds of Horses": [
+    "American Paint",
     "",
-    "",
-    "",
+    "Andalusian",
     "American Standardbred",
     "Nokota",
     "Ardennes",
@@ -198,10 +198,10 @@
     "Cognac",
     "Absinthe",
     "Irish Whiskey",
+    "London Dry Gin",
     "",
-    "",
-    "",
-    "",
+    "Gran Corazon Madeira",
+    "Scotch Whisky",
     "Tennessee Whiskey"
   ],
   "Arrowheads": [
@@ -253,33 +253,33 @@
     "Goat Hair Brush",
     "Horse Hair Brush",
     "",
+    "New Guinea Rosewood Hairbrush",
+    "",
+    "Boxwood Comb",
     "",
     "",
     "",
     "",
-    "",
-    "",
-    "",
-    "",
-    "",
+    "Jade Hairpin",
+    "Metal Hairpin",
     ""
   ],
   "Necklaces": [
+    "Braxton Amethyst",
     "",
     "",
     "",
     "",
     "",
     "",
-    "",
-    "",
-    ""
+    "Richelieu Amethyst Necklace",
+    "Dane Topaz"
   ],
   "Bracelets": [
-    "",
-    "",
-    "",
-    "",
+    "Infanta Turquoise",
+    "Ojeda Rose Gold Bangle",
+    "Helena Sapphire",
+    "Durant Pearl",
     "",
     "",
     "",
@@ -309,6 +309,6 @@
     "",
     "",
     "",
-    ""
+    "Yates Diamond"
   ]
 }
