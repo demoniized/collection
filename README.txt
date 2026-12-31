@@ -1,1 +1,0 @@
-FIRST: Back up the current GitHub index.html and collectibles.json. Rename the existing index.html to collector.html and commit. THEN upload this index.html and outpost-header.png. Keep collectibles.json and western-header.png. Login is only a visual preview, NOT active. Do not publish real PIN registration until a secure backend is implemented.
