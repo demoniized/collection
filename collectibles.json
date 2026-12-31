@@ -1,7 +1,7 @@
 {
   "Artists, Painters, Writers, and...": [
     "Edith Corrine",
-    "",
+    "Elsie Rose",
     "W.G. Hoyt",
     "Miss Maud Delancy",
     "Preston Stephenson",
@@ -15,7 +15,7 @@
   ],
   "Fauna of North America": [
     "Black Widow Spider",
-    "",
+    "Bloodhound",
     "Bluejay",
     "Catfish",
     "Coral Snake",
@@ -29,7 +29,7 @@
   ],
   "Prominent Americans": [
     "President Fisher",
-    "",
+    "President Hardin",
     "Lillian Powell",
     "Leviticus Cornwall",
     "JD McKnight",
@@ -43,7 +43,7 @@
   ],
   "Stars of the Stage": [
     "Laurence Dunn",
-    "",
+    "Louis Durand",
     "Jesse Raymond",
     "Augusta Tremlow",
     "Mabel Potter",
@@ -57,7 +57,7 @@
   ],
   "Gems of Beauty": [
     "Leila Stetson",
-    "",
+    "Isabelle Barlow",
     "Hattie Langtry",
     "Isabelle Standish",
     "Maud Engel",
@@ -71,7 +71,7 @@
   ],
   "Famous Gunslingers": [
     "Frank Heck",
-    "",
+    "Otis Miller Boys",
     "Jack Hall Gang",
     "Butcher Brothers",
     "Flaco Hernandez",
@@ -84,8 +84,8 @@
     "Bart Love"
   ],
   "Amazing Inventions": [
-    "",
-    "",
+    "Steam Locomotive",
+    "Player Piano",
     "Electrical Execution Apparatus",
     "WM A Burt's Typewriter",
     "Buck's Revolver",
@@ -98,8 +98,8 @@
     "Fountain Pen"
   ],
   "Vistas and Sceneries": [
-    "",
-    "",
+    "New York",
+    "Saint Denis",
     "Blackwater",
     "Armadillo",
     "Rio Bravo",
@@ -112,8 +112,8 @@
     "Annesburg"
   ],
   "Wild Flora of North America": [
-    "",
-    "",
+    "Golden Currant",
+    "Hummingbird Sage",
     "Oleander Sage",
     "Yarrow",
     "Indian Tobacco",
@@ -126,8 +126,8 @@
     "Carolina Lupine"
   ],
   "World’s Champions": [
-    "",
-    "",
+    "Percy Wood",
+    "Edwin A. Rowe",
     "Theobaud Getzin",
     "H.T. Slocum",
     "R.S. Harradon",
@@ -140,8 +140,8 @@
     "Axel McCormack"
   ],
   "Marvels of Travel": [
-    "",
-    "",
+    "Packet Ship",
+    "Schooner",
     "Camel Caravan",
     "Elephant Carriage",
     "Goat Carriage",
@@ -155,7 +155,7 @@
   ],
   "Breeds of Horses": [
     "American Paint",
-    "",
+    "Appaloosa",
     "Andalusian",
     "American Standardbred",
     "Nokota",
@@ -199,7 +199,7 @@
     "Absinthe",
     "Irish Whiskey",
     "London Dry Gin",
-    "",
+    "Old Tim Gin",
     "Gran Corazon Madeira",
     "Scotch Whisky",
     "Tennessee Whiskey"
@@ -255,23 +255,23 @@
     "",
     "New Guinea Rosewood Hairbrush",
     "",
-    "Boxwood Comb",
-    "",
-    "",
-    "",
-    "",
+    "Cherrywood Comb",
+    "Ivory Comb",
+    "Tortoiseshell Comb",
+    "Ebony Hairpin",
+    "Ivory Hairpin",
     "Jade Hairpin",
     "Metal Hairpin",
-    ""
+    "Boxwood Comb"
   ],
   "Necklaces": [
     "Braxton Amethyst",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+    "Tuamotu Pearl",
+    "Gosselin White Gold",
+    "Rou Pearl",
+    "Ainsworth Cross",
+    "Pelle Pearl",
+    "Blakely Miniature",
     "Richelieu Amethyst Necklace",
     "Dane Topaz"
   ],
@@ -281,9 +281,9 @@
     "Helena Sapphire",
     "Durant Pearl",
     "",
-    "",
-    "",
-    ""
+    "Abello Ruby Bangle",
+    "Elliston Carved",
+    "Greco Sapphire"
   ],
   "Earrings": [
     "Emmeline Coral",
@@ -299,13 +299,13 @@
     "Ursula Citrine"
   ],
   "Rings": [
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+    "Harland Coral",
+    "Bosque Emerald",
+    "Beaulieux Diamond",
+    "Pilgrim Moonstone",
+    "Aubrey Onyx",
+    "Bonnard Pearl",
+    "Magnate Turquoise",
     "",
     "",
     "",
