@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demoniized's Outpost</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --baby-pink: #feb9cf;
+      --red: #e81e31;
+      --blush: #f695b0;
+      --hot-pink: #f96c92;
+      --raspberry: #f34b64;
+      --cream: #f0e8db;
+      --ink: #64172c;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Be Vietnam Pro", Arial, sans-serif;
+      background: var(--baby-pink) url("pink-cowprint.png") center top / cover no-repeat fixed;
+    }
+    a, a:link, a:visited { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    button:focus-visible, input:focus-visible, a:focus-visible {
+      outline: 3px solid var(--red);
+      outline-offset: 3px;
+    }
+
+    /* The header is a real image: its full 1920 x 1371 artwork stays visible. */
+    .hero {
+      display: flex;
+      justify-content: center;
+      background: var(--cream);
+      border-bottom: 4px solid var(--red);
+      padding: 0;
+      margin: 0;
+    }
+    .header-image {
+      display: block;
+      width: 100%;
+      max-width: 1920px;
+      height: auto;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      max-width: 1180px;
+      margin: 14px auto;
+      background: rgba(246, 149, 176, 0.96);
+      border: 3px solid var(--ink);
+      border-radius: 32px;
+      box-shadow: 0 4px 0 #e81e3170;
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      padding: 8px 12px;
+    }
+    .nav a { padding: 10px 14px; border-radius: 22px; font-size: .82rem; font-weight: 800; }
+    .nav a:hover, .nav a.active { background: var(--hot-pink); color: white; }
+
+    main { max-width: 1160px; margin: auto; padding: 12px 18px 70px; }
+    .welcome, .card {
+      background: rgba(246, 149, 176, 0.96);
+      border: 3px solid var(--ink);
+      border-radius: 28px;
+      box-shadow: 0 5px 0 #e81e3155;
+    }
+    .welcome {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: center;
+      padding: 25px 30px;
+      margin: 22px 0 40px;
+    }
+    .welcome h1 {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      line-height: 1.1;
+      margin: 0;
+      color: var(--red);
+    }
+    .welcome p { font-size: .86rem; font-weight: 800; }
+    .form { border-left: 2px solid var(--red); padding-left: 24px; }
+    .form label { display: block; font-size: .8rem; font-weight: 700; margin: 6px 0; }
+    .form input {
+      width: 100%;
+      padding: 11px;
+      background: #ffe0eb;
+      border: 2px solid #a7445c;
+      border-radius: 14px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 10px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      color: white !important;
+      font-weight: 900;
+      text-align: center;
+      background: var(--hot-pink);
+      border: 2px solid var(--red);
+      border-radius: 25px;
+      cursor: pointer;
+    }
+    .btn:disabled { opacity: .55; cursor: not-allowed; }
+    .notice { font-size: .75rem !important; font-weight: 500 !important; line-height: 1.5; }
+
+    .tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .card {
+      display: grid;
+      grid-template-columns: 155px 1fr;
+      gap: 10px;
+      align-items: center;
+      padding: 18px;
+      min-height: 240px;
+      border-style: double;
+      border-width: 4px;
+    }
+    .card img { width: 100%; height: 165px; object-fit: contain; }
+    .card h2 { margin: 0 0 10px; color: var(--red); font-size: clamp(1.2rem, 2.5vw, 1.9rem); line-height: 1.1; }
+    .card { background: rgba(254, 185, 207, 0.97); }
+    .welcome { background: rgba(254, 185, 207, 0.97); }
+    .nav { background: rgba(246, 149, 176, 0.97); }
+    .card p { line-height: 1.55; font-size: .9rem; }
+    .tag { display: inline-block; padding: 9px 12px; background: var(--blush); border-radius: 20px; font-size: .8rem; font-weight: 800; }
+    footer { padding: 20px; text-align: center; background: rgba(254,185,207,.97); font-size: .78rem; }
+
+    @media (max-width: 780px) {
+      .tools { grid-template-columns: 1fr; }
+      .welcome { grid-template-columns: 1fr; }
+      .form { border-left: 0; border-top: 2px solid var(--red); padding: 16px 0 0; }
+      body { background-attachment: scroll; }
+    }
+    @media (max-width: 480px) {
+      .nav { margin: 8px; }
+      .nav a { padding: 7px; font-size: .73rem; }
+      .card { grid-template-columns: 110px 1fr; padding: 12px; min-height: 180px; }
+      .card img { height: 120px; }
+      .welcome { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="header-image" src="outpost-header.png" alt="Demoniized's Outpost, an unofficial Hitching Post companion">
+  </header>
+
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="active" href="index.html">Home</a>
+      <a href="collector.html">Collector</a>
+      <a href="#tools">Herbalist</a>
+      <a href="#tools">Breeding</a>
+      <a href="#tools">My Stables</a>
+      <a href="#account">Account</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="welcome" id="account">
+      <div>
+        <h1 id="welcome-heading">Howdy, Cowpoke! ♡</h1>
+        <p>WELCOME TO YOUR OUTPOST.</p>
+      </div>
+      <div class="form">
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Username" autocomplete="username" disabled>
+        <label for="pin">Six-digit PIN</label>
+        <input id="pin" type="password" inputmode="numeric" maxlength="6" placeholder="••••••" disabled>
+        <div class="actions">
+          <button class="btn" type="button" disabled>Saddle Up!</button>
+          <button class="btn" type="button" disabled>Create Account</button>
+        </div>
+        <p class="notice">Login preview only. Secure username-and-PIN authentication has not been connected yet.</p>
+      </div>
+    </section>
+
+    <section class="tools" id="tools" aria-label="Outpost tools">
+      <article class="card">
+        <img src="collector-icon.png" alt="Pink collectible cards tied with a bow">
+        <div><h2>Collector's Compendium</h2><p>Track collectibles, completed sets, and progress toward 100% completion.</p><a class="btn" href="collector.html">Open Collector Tracker →</a></div>
+      </article>
+      <article class="card">
+        <img src="herbalist-icon.png" alt="Botanical herbs tied with a pink bow">
+        <div><h2>Herbalist's Journal</h2><p>Track plants, herbs, and gathering materials throughout the frontier.</p><span class="tag">Coming soon</span></div>
+      </article>
+      <article class="card">
+        <img src="breeding-icon.png" alt="Silver horseshoe with pink hearts and a bow">
+        <div><h2>The Breeding Barn</h2><p>Compare horse stats and plan pairings using verified server mechanics.</p><span class="tag">Coming soon</span></div>
+      </article>
+      <article class="card">
+        <img src="stables-icon.png" alt="Illustrated horse portrait with pink bow">
+        <div><h2>My Stables</h2><p>Manage your horses, stats, skills, lineage, and more.</p><span class="tag">Coming soon</span></div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    An Unofficial Hitching Post Companion. Not operated by or affiliated with the server.<br>
+    Visual in this file was generated with Microsoft Copilot.
+  </footer>
+</body>
+</html>
