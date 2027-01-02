@@ -252,9 +252,9 @@
     "Ebony Hair Brush",
     "Goat Hair Brush",
     "Horse Hair Brush",
-    "",
+    "Rosewood Hairbrush",
     "New Guinea Rosewood Hairbrush",
-    "",
+    "Boxwood Comb",
     "Cherrywood Comb",
     "Ivory Comb",
     "Tortoiseshell Comb",
@@ -262,7 +262,7 @@
     "Ivory Hairpin",
     "Jade Hairpin",
     "Metal Hairpin",
-    "Boxwood Comb"
+    "Carved Wooden Hairpin"
   ],
   "Necklaces": [
     "Braxton Amethyst",
@@ -280,7 +280,7 @@
     "Ojeda Rose Gold Bangle",
     "Helena Sapphire",
     "Durant Pearl",
-    "",
+    "Hajnal Garnet Bangle",
     "Abello Ruby Bangle",
     "Elliston Carved",
     "Greco Sapphire"
@@ -306,9 +306,9 @@
     "Aubrey Onyx",
     "Bonnard Pearl",
     "Magnate Turquoise",
-    "",
-    "",
-    "",
+    "Banais Topaz",
+    "Thorburn Turquoise",
+    "Sackville Diamond",
     "Yates Diamond"
   ]
 }
